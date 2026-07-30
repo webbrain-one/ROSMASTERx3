@@ -29,6 +29,15 @@ Welcome to the ultimate guide on running a powerful AI-powered bot in just **60 
 
 ---
 
+## 🖥️ **Hardware Requirements**
+- **NVIDIA Jetson Orin NX**
+  - **16GB Model**: Recommended for optimal performance running Moondream2 and Whisper concurrently.
+  - **8GB Model**: Fully compatible and tested, though users may experience slightly higher latency or need to monitor memory usage.
+- **Robot Chassis**: ROSMASTER X3 (or any ROS-compatible bot with similar control APIs)
+- **Storage & Power**: 64GB+ eMMC/SD, 19V/3.42A Power Supply
+
+---
+
 ## 🚀 **Setup & Installation**
 ### **1️⃣ Install Dependencies**
 ```bash
